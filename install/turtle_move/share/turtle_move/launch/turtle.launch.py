@@ -3,7 +3,7 @@ from launch_ros.actions import Node
 
 def generate_launch_description():
     return LaunchDescription([
-        # 1. Запускаем ноду с черепашашкой
+        # 1. Запускаем ноду с черепашкой
         Node(
             package='turtlesim',
             executable='turtlesim_node',
@@ -12,8 +12,8 @@ def generate_launch_description():
         
         # 2. Запускаем нашу ноду для управления черепашкой
         Node(
-            package='turtle_move', # Имя пакета (папки с программой)
+            package='turtle_move', # Имя пакета
             executable='turtle_move', # Имя исполняемого файла (команды)
-            name='turtle_node' # Имя ноды в системе
+            name='turtle_node' # Имя ноды
         ),
     ])
