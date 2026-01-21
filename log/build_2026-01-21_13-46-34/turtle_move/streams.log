@@ -1,0 +1,22 @@
+[0.783s] Invoking command in '/home/vlad/ros2_t/src/turtle_move': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vlad/ros2_t/build/turtle_move/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vlad/ros2_t/install/turtle_move/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtle_move build --build-base /home/vlad/ros2_t/build/turtle_move/build install --record /home/vlad/ros2_t/build/turtle_move/install.log --single-version-externally-managed install_data
+[1.044s] running egg_info
+[1.064s] writing ../../build/turtle_move/turtle_move.egg-info/PKG-INFO
+[1.064s] writing dependency_links to ../../build/turtle_move/turtle_move.egg-info/dependency_links.txt
+[1.064s] writing entry points to ../../build/turtle_move/turtle_move.egg-info/entry_points.txt
+[1.064s] writing requirements to ../../build/turtle_move/turtle_move.egg-info/requires.txt
+[1.064s] writing top-level names to ../../build/turtle_move/turtle_move.egg-info/top_level.txt
+[1.105s] reading manifest file '../../build/turtle_move/turtle_move.egg-info/SOURCES.txt'
+[1.106s] writing manifest file '../../build/turtle_move/turtle_move.egg-info/SOURCES.txt'
+[1.106s] running build
+[1.106s] running build_py
+[1.106s] running install
+[1.113s] running install_lib
+[1.133s] running install_data
+[1.133s] copying launch/turtle.launch.py -> /home/vlad/ros2_t/install/turtle_move/share/turtle_move/launch
+[1.133s] running install_egg_info
+[1.154s] removing '/home/vlad/ros2_t/install/turtle_move/lib/python3.12/site-packages/turtle_move-0.0.0-py3.12.egg-info' (and everything under it)
+[1.154s] Copying ../../build/turtle_move/turtle_move.egg-info to /home/vlad/ros2_t/install/turtle_move/lib/python3.12/site-packages/turtle_move-0.0.0-py3.12.egg-info
+[1.155s] running install_scripts
+[1.286s] Installing turtle_move script to /home/vlad/ros2_t/install/turtle_move/lib/turtle_move
+[1.286s] writing list of installed files to '/home/vlad/ros2_t/build/turtle_move/install.log'
+[1.318s] Invoked command in '/home/vlad/ros2_t/src/turtle_move' returned '0': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/vlad/ros2_t/build/turtle_move/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vlad/ros2_t/install/turtle_move/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtle_move build --build-base /home/vlad/ros2_t/build/turtle_move/build install --record /home/vlad/ros2_t/build/turtle_move/install.log --single-version-externally-managed install_data
